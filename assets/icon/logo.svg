@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" shape-rendering="crispEdges"><rect width="1024" height="1024" fill="#0B5D4F"/><path fill="#FFE8B0" d="M320 192h384v64h-384zM256 256h64v64h-64zM704 256h64v64h-64zM192 320h64v384h-64zM768 320h64v384h-64zM256 704h64v64h-64zM704 704h64v64h-64zM320 768h384v64h-384zM448 320h128v128h-128zM384 448h256v128h-256zM320 576h384v64h-384zM384 640h256v64h-256z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+  <linearGradient id="bgGrad" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#064E3B"/></linearGradient>
+  <radialGradient id="topGlow" cx="260" cy="220" r="680" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.24"/><stop offset="100%" stop-color="#5EEAD4" stop-opacity="0"/></radialGradient>
+  <radialGradient id="botGlow" cx="780" cy="820" r="520" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#F59E0B" stop-opacity="0.28"/><stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/></radialGradient>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.22"/></filter><linearGradient id="flame" x1="512" y1="226" x2="512" y2="540" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#FFFBEB"/><stop offset="55%" stop-color="#FDE047"/><stop offset="100%" stop-color="#F59E0B"/></linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bgGrad)"/>
+  <rect width="1024" height="1024" fill="url(#topGlow)"/>
+  <rect width="1024" height="1024" fill="url(#botGlow)"/>
+  <g filter="url(#sh)"><circle cx="512" cy="404" r="154" fill="#FDE047" fill-opacity="0.18"/><path d="M 512 232 C 512 232 612 362 612 442 C 612 500 568 544 512 544 C 456 544 412 500 412 442 C 412 362 512 232 512 232 Z" fill="url(#flame)"/><path d="M 512 332 C 512 332 560 404 560 452 C 560 482 538 504 512 504 C 486 504 464 482 464 452 C 464 404 512 332 512 332 Z" fill="#FFFFFF"/><path d="M 272 572 Q 512 632 752 572 C 734 694 636 764 512 764 C 388 764 290 694 272 572 Z" fill="#FEF3C7"/><ellipse cx="512" cy="574" rx="224" ry="30" fill="#F59E0B" fill-opacity="0.45"/></g>
+</svg>
